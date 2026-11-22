@@ -1,0 +1,11 @@
+,cost (mean ± 95% CI),failures,forced_outage_weeks,pm_jobs,repairs,inspections,violations
+Value iteration optimum,160.0 ± 2.2,0.0,0.0,6.5,0.0,0.0,0.0
+Run to failure,1246.7 ± 37.7,5.68,0.63,0.0,5.6,0.0,0.0
+Fixed rotation (k=4),634.0 ± 17.7,0.97,0.15,18.66,0.96,0.0,0.0
+Belief threshold,301.4 ± 12.0,0.32,0.06,6.77,0.32,26.31,0.0
+Most likely state,799.3 ± 42.1,2.32,0.72,3.36,1.87,0.0,0.0
+Q-learning (full),302.5 ± 11.8,0.27,0.2,6.47,0.25,0.0,0.0
+DDQN raw,380.1 ± 8.9,0.39,0.13,7.68,0.24,39.16,0.0
+DDQN belief,371.3 ± 9.4,0.5,0.14,7.14,0.34,28.59,0.0
+PPO raw,372.6 ± 6.4,0.74,0.07,7.64,0.72,18.43,0.0
+PPO belief,306.7 ± 6.9,0.42,0.07,8.2,0.39,5.56,0.0
