@@ -17,7 +17,7 @@ pip install -r requirements.txt
 jupyter notebook COMP6008_pump_maintenance.ipynb
 ```
 
-Then run all cells. With `QUICK_MODE = True` the notebook loads the saved results from `results/` instead of retraining. Set it to `False` to retrain everything from scratch (about 7 hours on one CPU core).
+Then run all cells. With `QUICK_MODE = True` the notebook loads the saved results from `results/` instead of retraining. Set it to `False` to retrain everything from scratch (about 14 hours on one CPU core).
 
 ## Contents
 
